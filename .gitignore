@@ -1,0 +1,6 @@
+# model weights exceed GitHub's 100 MB file limit — regenerate with: python train_bert.py
+saved_bert_model/model.safetensors
+
+__pycache__/
+*.pyc
+training_log.txt
